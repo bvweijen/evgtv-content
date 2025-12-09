@@ -1,0 +1,99 @@
+@import url('https://fonts.bunny.net/css?family=akshar:300,400,500,600,700');
+@import url('https://fonts.googleapis.com/css2?family==Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme inline {
+    --font-sans: Instrument Sans, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* === Background sizes === */
+@layer utilities {
+    .bg-auto { background-size: auto; }
+    .bg-cover { background-size: cover; }
+    .bg-contain { background-size: contain; }
+}
+
+/* === Custom colors === */
+@layer utilities {
+    .text-dark-red { color: #380a0a; }
+    .bg-dark-red { background-color: #380a0a; }
+
+    .text-blue { color: #13215DFF; }
+    .bg-blue { background-color: #13215DFF; }
+
+    .text-news-blue { color: #020051; }
+    .bg-news-blue { background-color: #020051; }
+
+    .text-news-light-blue { color: #4a48b7; }
+    .bg-news-light-blue { background-color: #4a48b7; }
+}
+
+/* === Custom fonts === */
+@layer base {
+    body { font-family: "Helvetica Neue", Arial, sans-serif; }
+
+    .font-sans { font-family: "Nunito", sans-serif; }
+    .font-upper { font-family: "Akshar", sans-serif; }
+    .font-qatar { font-family: Qatar2022, sans-serif; }
+    .font-default { font-family: "Helvetica Neue", Arial, sans-serif; }
+    .font-lato { font-family: "Lato", sans-serif; }
+    .font-anton { font-family: "Anton", sans-serif; }
+}
+
+.eredivisie-table {
+    th,
+    td {
+        padding: 1px;
+    }
+}
+
+.padding-small-table {
+    th,
+    td {
+        padding: 3px;
+    }
+}
+
+.west2-2-table,
+.padding-table {
+    th,
+    td {
+        padding: 5px;
+    }
+}
+
+.padding-15-table {
+    th,
+    td {
+        padding: 15px;
+    }
+}
+
+.topscorers-table {
+    th,
+    td {
+        padding: 20px;
+    }
+}
+
+.wk-table {
+    th,
+    td {
+        padding: 10px;
+    }
+}
+
+
+#sport-link {
+    table.article {
+        width: 100%;
+
+        th, td {
+            text-align: left;
+        }
+    }
+}

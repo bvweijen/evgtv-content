@@ -3,7 +3,6 @@
 use App\Http\Controllers\ChampionsLeagueDutchController;
 use App\Http\Controllers\ChampionsLeagueV2Controller;
 use App\Http\Controllers\CuescoreController;
-use App\Http\Controllers\DartsController;
 use App\Http\Controllers\EredivisieVrouwenController;
 use App\Http\Controllers\F1Controller;
 use App\Http\Controllers\Hockey\HockeyCompetitionController;
@@ -122,7 +121,6 @@ Route::get('/traffic', TrafficController::class);
 Route::get('/f1/{year}/standings', [F1Controller::class, 'standings']);
 
 Route::get('/tennis/{competition}/standings', [F1Controller::class, 'standings']);
-Route::get('/darts', DartsController::class);
 Route::get('/padel', PadelController::class);
 
 Route::get('/hockey/competition/{competitionId}/standings', [HockeyCompetitionController::class, 'standingsAll']);
